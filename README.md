@@ -1,6 +1,8 @@
 Minestuck
 =========
 
+The Canon Compliance fork of Minestuck is made specifically to work with Craftbound! If you are not using this on the Craftbound modpack, the Seventh Gate **will not work properly!**
+
 * Discord Server: https://discordapp.com/invite/tEKWvqH
 * Curseforge Page + Download: https://minecraft.curseforge.com/projects/minestuck
 * Twitter: https://twitter.com/MinestuckMod

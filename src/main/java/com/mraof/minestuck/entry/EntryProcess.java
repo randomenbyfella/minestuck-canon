@@ -487,5 +487,7 @@ public class EntryProcess
 		GateBlock.placeGate(level, new BlockPos(0, GateHandler.GATE_HEIGHT_1, 0), GateHandler.Type.GATE_1, 0);
 		GateBlock.placeGate(level, new BlockPos(0, GateHandler.GATE_HEIGHT_2, 0), GateHandler.Type.GATE_2, 0);
 		GateBlock.placeGate(level, new BlockPos(0, GateHandler.GATE_HEIGHT_3, 0), GateHandler.Type.GATE_3, 0);
+		GateBlock.placeGate(level, new BlockPos(0, GateHandler.GATE_HEIGHT_4, 0), GateHandler.Type.GATE_4, 0);
+		GateBlock.placeGate(level, new BlockPos(0, GateHandler.GATE_HEIGHT_5, 0), GateHandler.Type.GATE_5, 0);
 	}
 }
